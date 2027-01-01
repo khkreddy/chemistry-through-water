@@ -1,0 +1,86 @@
+name: Teacher note
+description: Share one teaching idea, observation, article or correction for a chapter.
+title: '[Teacher note] '
+body:
+- type: markdown
+  attributes:
+    value: Write in your preferred language. Share a proposed improvement or the evidence that should make us reconsider something. This issue and your account name
+      will be public. Omit identifying details, pupil work, restricted material and copies of papers.
+- type: dropdown
+  id: chapter
+  attributes:
+    label: Chapter
+    options:
+    - 01 · Which oxygen atom?
+    - 02 · Why water bends and sticks
+    - 03 · Counting a drop
+    - 04 · The price of making water
+    - 05 · When a reaction takes time
+    - 06 · When nothing seems to change
+    - 07 · A row of oxides meets water
+    - 08 · Rain and tap water
+    - 09 · How to read a carbon skeleton
+    - 10 · Where the oxygen goes
+    - 11 · A spectrum as evidence
+    - 12 · Making and unmaking molecules
+    - 13 · Why a salt dissolves
+    - 14 · What keeps the pH steady?
+    - 15 · Charge in motion
+    - 16 · When water becomes a ligand
+    - 17 · Testing a mechanism
+    - 18 · A ring changes the rules
+    - 19 · Water attacks a carbonyl
+    - 20 · Which link will water break?
+    - 21 · The disappearing signal
+  validations:
+    required: true
+- type: input
+  id: lesson
+  attributes:
+    label: Lesson or practical skill
+    placeholder: For example, what happens when water boils?
+- type: dropdown
+  id: kind
+  attributes:
+    label: What are you sharing?
+    options:
+    - Classroom observation
+    - Proposed teaching idea
+    - Research article
+    - Correction
+    - Practical or data skill
+  validations:
+    required: true
+- type: textarea
+  id: note
+  attributes:
+    label: Your note
+    description: What should change in the text, the picture or the sequence? What led you to this view? Distinguish experience from a suggestion.
+    placeholder: A learner may say that the bonds break. I would ask them to draw...
+  validations:
+    required: true
+- type: textarea
+  id: evidence
+  attributes:
+    label: What would convince you that the learner understood?
+    description: An example, question, predicted response or counterexample is welcome.
+- type: textarea
+  id: source
+  attributes:
+    label: Source and limitations
+    description: A DOI, stable link, general teaching context or relevant language helps us check the claim. What limits its use?
+- type: input
+  id: credit
+  attributes:
+    label: Preferred credit in the book
+    description: If you wish, give a display name or pseudonym, or ask for no printed credit. Editors will confirm with you before reuse.
+- type: checkboxes
+  id: permissions
+  attributes:
+    label: Public sharing and permission
+    options:
+    - label: I understand this issue is public. My contribution contains no identifiable pupil details or restricted material.
+      required: true
+    - label: I have the right to share this note. Editors may review it for this book. They will check permission and credit with me before adapting it or sending
+        it to an AI service.
+      required: true
