@@ -201,3 +201,18 @@ nav [aria-current]{border-bottom:2px solid var(--rust)}
 #referenceBox label{margin-bottom:6px}
 @media(max-width:660px){.searchgrid{grid-template-columns:minmax(0,1fr)}.searchgrid button{justify-self:start}.refs{display:block}.refs a{margin:6px 0}}
 @media print{.lookup{display:none}}
+
+#inputs27{min-width:0;border:0;padding:0;margin:0}
+#card [hidden],.tools27 [hidden]{display:none!important}
+.tools27,.consent27,#transfer{padding:1.1rem;background:#f1f6fa;border-radius:8px;margin:18px 0}
+.tools27{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+#saveState,#instructions,#status{font:16px/1.45 "Segoe UI",sans-serif;color:#133e64;overflow-wrap:anywhere}
+#status{margin:16px 0;font-weight:600}
+#card .minor,.tools27 .minor{background:white;color:#153f70;border:1px solid #7a93b1}
+#card .minor:hover,.tools27 .minor:hover{background:#e1ebf5}
+#card .consent27 label{display:block;color:#192f49;padding-left:2rem;position:relative}
+#card .consent27 input{width:19px;height:19px;margin:2px 10px 0 0;position:absolute;left:0}
+#card .actions{gap:12px}#card #transfer{border-left:4px solid #af3d20}
+#inputs27 :is(input,textarea,select){max-width:100%}
+#note #refpage{overflow-wrap:anywhere}
+#card button{line-height:1.45}
