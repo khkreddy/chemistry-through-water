@@ -39,6 +39,12 @@ body:
   attributes:
     label: Lesson or practical skill
     placeholder: For example, what happens when water boils?
+- type: input
+  id: syllabus
+  attributes:
+    label: Cambridge 9701 syllabus reference
+    description: Enter the subsection or numbered statement from the 2025–2027 syllabus. Include a lettered part if relevant.
+    placeholder: For example, 3.6.1(b), p. 21
 - type: dropdown
   id: kind
   attributes:

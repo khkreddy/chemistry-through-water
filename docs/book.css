@@ -186,3 +186,18 @@ nav [aria-current]{border-bottom:2px solid var(--rust)}
 .credits .kicker{line-height:1.6}
 @media(max-width:550px){#people li{grid-template-columns:1fr}.creditControls button{min-height:44px}nav div{display:flex;flex-wrap:wrap;gap:6px 15px}}
 @media print{.creditControls{display:none}#people li{break-inside:avoid}}
+
+.lookup{margin:22px 0 12px;border-top:2px solid var(--blue);padding:20px 0 8px}
+.lookup p{max-width:78ch}
+.searchgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:15px;align-items:end;margin:18px 0}
+.searchgrid label{margin:0}
+.refs,#refpage{font:15px/1.55 'Segoe UI',Arial,sans-serif}
+.refs{display:flex;align-items:baseline;gap:12px;margin:5px 0 14px}
+.refs b{font-size:13px;letter-spacing:.05em;color:var(--muted)}
+.refs a,#refpage a{display:block;width:fit-content;margin:3px 0;text-decoration:none}
+.refs a:hover,#refpage a:hover{text-decoration:underline}
+.refs span,#refpage span{white-space:nowrap;color:#894021}
+#referenceBox{margin:4px 0 25px;padding:16px;background:#f2f6fa}
+#referenceBox label{margin-bottom:6px}
+@media(max-width:660px){.searchgrid{grid-template-columns:minmax(0,1fr)}.searchgrid button{justify-self:start}.refs{display:block}.refs a{margin:6px 0}}
+@media print{.lookup{display:none}}
