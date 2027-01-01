@@ -84,3 +84,11 @@ body:
     - label: I have the right to share this note. Editors may review it for this book. They will check permission and credit with me before adapting it or sending
         it to an AI service.
       required: true
+- type: checkboxes
+  id: listing
+  attributes:
+    label: Website contributor list
+    description: Optional. Uncheck this box on your posted issue to leave the list for this note. Your issue stays public. Book credit and permission to reuse your note are separate.
+    options:
+    - label: Show my GitHub username and chapter on the website contributor list for this note.
+      required: false

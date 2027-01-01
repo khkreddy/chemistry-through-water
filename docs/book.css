@@ -172,3 +172,17 @@ nav [aria-current]{border-bottom:2px solid var(--rust)}
 .journal .endnote h2{font-size:26px}
 @media(max-width:730px){.equations,.peaks{grid-template-columns:1fr}.equations>div,.peaks>div{padding:16px 6px}.journal{margin-top:34px}.journal .try summary,.sidepath .try summary{font-size:19px}}
 @media print{.journal{margin:0;max-width:none}.journal section,.journal .try,.journal figure{break-inside:avoid}.journal .try,.sidepath .try{display:block}.journal .try summary,.sidepath .try summary{border:0;font-size:13pt}.journal details::details-content,.sidepath details::details-content{content-visibility:visible}.journal section,.sidepath#ether{break-before:page;margin-top:0;padding-top:0;border:0}.journal #rock{break-before:auto}.sidepath{max-width:none;break-inside:avoid}.sidepath h2{margin:4px 0}.sidepath .kicker{font-size:10pt}.sidepath{padding-top:8px;margin-top:8px}.sidepath#ether{padding-top:0;margin-top:0}.journal h1{font-size:23pt}.journal h2,.sidepath h2{font-size:19pt}.journal .endnote{display:none}.journal figure{margin:8px 0}.journal p,.journal section p,.sidepath p{margin:6px 0}.journal .try,.sidepath .try{margin:0}.journal summary,.sidepath summary{padding:3px 0}.peaks>div,.equations>div{padding:6px}.peaks strong{font-size:24pt}.journal .trail,.journal figcaption,.journal .stamp{font-size:11pt}.journal summary:after,.sidepath summary:after{display:none}}
+
+.creditControls{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin-top:24px}
+.creditControls label{flex:1 1 265px;margin:0;min-width:0}
+.creditControls button{font-size:15px}
+.creditControls button:disabled{background:#596578;cursor:wait}
+#people{list-style:none;padding:0;margin:20px 0}
+#people li{display:grid;grid-template-columns:minmax(140px,1fr) minmax(240px,2fr);gap:8px 20px;padding:18px 0;border-top:1px solid var(--rule);overflow-wrap:anywhere}
+#people div{display:grid;gap:6px;font:17px/1.55 "Segoe UI",Arial,sans-serif}
+#people li>a{align-self:start}
+#feedbackList{color:var(--ink);padding:16px;background:#f2f6fa;border-left:2px solid var(--blue)}
+#feedbackList:empty{display:none}
+.credits .kicker{line-height:1.6}
+@media(max-width:550px){#people li{grid-template-columns:1fr}.creditControls button{min-height:44px}nav div{display:flex;flex-wrap:wrap;gap:6px 15px}}
+@media print{.creditControls{display:none}#people li{break-inside:avoid}}

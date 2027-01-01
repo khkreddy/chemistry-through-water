@@ -9,3 +9,9 @@ One short example, an overlooked condition, a question that helped, a paper or a
 Your issue and account name are public. Omit names of students, identifiable anecdotes, private material and copied exam questions. A note can be reviewed without being reused. We will agree attribution and permission before adaptation or AI-assisted editing. Editors will check the chemistry and context, resolve conflicting evidence and explain the change or why a proposal remains open.
 
 [Evidence behind the sample lesson](https://khkreddy.github.io/chemistry-through-water/sources.html)
+
+## Website acknowledgement
+
+To join the [contributor list](https://khkreddy.github.io/chemistry-through-water/contributors.html), tick the optional website box on the GitHub form. Each time the page loads it looks for public teacher notes with that box checked. It groups them by GitHub account and chapter. Credit acknowledges a submission, regardless of whether a lesson has changed. To leave the list, clear the box on each of your issues. Closing a valid note keeps its credit. A note closed as spam, marked as a duplicate or closed as unplanned is excluded.
+
+Leaving the box blank keeps you off the list for that note. The issue itself and your account remain public on GitHub. This choice is independent of book attribution, editorial reuse and AI-assisted editing.
