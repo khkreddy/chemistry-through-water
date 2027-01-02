@@ -1,0 +1,45 @@
+.lesson27 #start{margin:0;border:0;padding-top:8px}
+.lesson27 .syllabus a{font-size:15px}
+.lesson27 h1{font-size:clamp(38px,4.6vw,65px);line-height:1.06;text-wrap:balance}
+.lesson27 .rail a{font-size:14px;line-height:1.22;padding:5px 3px}
+.lesson27 .rail a:focus-visible{outline:3px solid #ab4d14}
+.studybook .problem>div{min-width:0}
+.lesson27 .lead,.lesson27 p,.problem p{overflow-wrap:anywhere}
+.studybook.printable13 .lesson27 article p{line-height:1.6}
+.studybook.printable13 .lesson27{margin:54px auto}
+.studybook.printable13 .lesson27 .kicker{border-top:3px solid #00554e;padding-top:16px}
+.studybook.printable13 .studybody{display:block}
+.studybook.printable13 section{scroll-margin-top:18px}
+@media(max-width:499px){.lesson27 article .steps13{padding:12px}.mols2{gap:10px}.lesson27 .lead{font-size:21px}.problem figure{padding:8px}}
+@media print{
+.studybook.printable13 .parthead{break-inside:avoid;display:block}
+.printable13 #practice .problem{display:block;break-inside:avoid}
+.studybook.printable13 .lesson27{margin:0}
+.studybook.printable13 .lesson27 article p{font-size:11pt;line-height:1.4}
+.studybook.printable13 h2,.studybook.printable13 h3{break-after:avoid}
+.lesson27 :is(figure.spread2,.steps13),.studybook .problem:has(.mols2){break-inside:auto}
+.mols2{display:block;columns:2;column-gap:12px}
+.sample2{break-inside:avoid;display:inline-block;width:100%;margin:4px 0;font-size:10pt}
+.sample2 svg{max-height:42mm}
+.lesson27 .sample2 span{font-size:10pt}
+.problem figure{break-inside:avoid}
+.problem figure svg{max-height:50mm}
+.lesson27 .answer,.lesson27 .join{break-inside:avoid}
+.lesson27 .study,.lesson27 .beyond{break-inside:auto}
+.studybook.printable13 .lesson27 .split{columns:2}
+}
+
+.lab3,.solution4{background:#f2f7f6;padding:clamp(8px,2.5vw,22px);margin:1.4em 0;border:1px solid #c7d5db;break-inside:avoid}
+.lab3 figcaption,.solution4 figcaption{font:600 17px/1.45 'Segoe UI',Arial,sans-serif;color:#16354d;margin:0 0 .8em}
+.lab3 svg,.solution4 svg{background:white;display:block;height:auto;width:100%;max-width:625px;margin:auto}
+.lab3 .test3{background:white;padding:14px;border-left:3px solid #0c695e;line-height:1.5}
+.lab3 .test3 summary{cursor:pointer;font-weight:600;color:#064f52}
+.lab3 .test3 p{margin:10px 0 0}
+.lab3 summary:focus-visible{outline:3px solid #984315;outline-offset:4px}
+.lab3 text,.hero13 text,.solution4 text{font-family:'Segoe UI',Arial,sans-serif}
+.solution4 p{font-size:16px}
+.lesson27 article p,.problem p{font-variant-numeric:lining-nums}
+@media (max-width:500px){.lab3,.solution4{padding:10px 6px}.lab3>p,.lab3 figcaption{padding:0 5px}.lab3 svg,.solution4 svg{min-width:0}}
+@media print{.lab3 svg,.solution4 svg{max-height:69mm}.lab3 figcaption,.lab3 .test3,.solution4 figcaption{font-size:10pt}.lab3,.solution4{padding:9px}.problem:has(.solution4){break-inside:auto}.solution4{break-inside:avoid}.printable13 [id$="sources"]{break-inside:avoid}.printable13 .lesson27 li{break-inside:avoid}}
+
+.lab3 svg text,.solution4 svg text{font-weight:550}.lab3 svg,.solution4 svg{max-width:580px}.lesson27 .lab3 figcaption,.solution4 figcaption{color:#174966}.studybook .problem p,.lesson27 article p{overflow-wrap:anywhere}@media print{.lesson27 .lab3,.solution4{break-inside:avoid}.lesson27 .lab3 svg{max-height:77mm}.studybook.printable13 .lesson27 .core h2{break-after:avoid}}
