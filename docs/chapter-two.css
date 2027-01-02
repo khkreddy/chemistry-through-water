@@ -1,0 +1,47 @@
+/* Chapter 2 · linked exercises, shape models and electron drawings */
+.lesson27 #start{margin:0;border:0;padding-top:8px}
+.lesson27 .syllabus a{font-size:15px}
+.lesson27 h1{font-size:clamp(38px,4.6vw,65px);line-height:1.06;text-wrap:balance}
+.lesson27 .rail a{font-size:14px;line-height:1.22;padding:5px 3px}
+.lesson27 .rail a:focus-visible{outline:3px solid #ab4d14}
+.mols2{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(197px,100%),1fr));align-items:stretch;margin:18px 0}
+.sample2{min-width:0;background:white;border:1px solid #c6d8dc;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:9px 6px;color:#173955;font:16px/1.4 'Segoe UI',Arial,sans-serif}
+.sample2 svg{display:block;width:100%;height:auto;max-width:264px;margin:auto}
+.sample2 strong{display:block;color:#153550;padding:4px 0}
+.sample2 span{font-size:15px}
+.mols2 svg text,.problem svg text{font-family:'Segoe UI',Arial,sans-serif}
+.lesson27 .spread2>figcaption:first-child{margin:0}
+.lesson27 .spread2>figcaption:last-child{margin:12px 0}
+.problem figure{margin:20px 0;background:#f3f7f9;border-top:2px solid #1f4c87;padding:14px}
+.problem figure svg,.lesson27 figure>svg{display:block;margin:0 auto;width:100%;height:auto;max-width:536px}
+.problem figure>svg[viewBox="0 0 280 210"],.lesson27 figure>svg[viewBox="0 0 280 210"]{max-width:400px}
+.problem figcaption{font:16px/1.4 'Segoe UI',Arial,sans-serif;color:#193954;margin-top:8px}
+.lesson27 article .steps13{padding:20px}
+.lesson27 .steps13 h2{font-size:1.52em;margin-top:.34em}
+.lesson27 .end a{font-weight:600}
+.studybook .ref13 a{font:14px/1.42 'Segoe UI',Arial,sans-serif;display:inline-block}
+.studybook .problem>div{min-width:0}
+.lesson27 .lead,.lesson27 p,.problem p{overflow-wrap:anywhere}
+.studybook.printable13 .lesson27 article p{line-height:1.6}
+.studybook.printable13 .lesson27{margin:54px auto}
+.studybook.printable13 .lesson27 .kicker{border-top:3px solid #00554e;padding-top:16px}
+.studybook.printable13 .studybody{display:block}
+.studybook.printable13 section{scroll-margin-top:18px}
+@media(max-width:499px){.lesson27 article .steps13{padding:12px}.mols2{gap:10px}.lesson27 .lead{font-size:21px}.problem figure{padding:8px}}
+@media print{
+.studybook.printable13 .parthead{break-inside:avoid;display:block}
+.printable13 #practice .problem{display:block;break-inside:avoid}
+.studybook.printable13 .lesson27{margin:0}
+.studybook.printable13 .lesson27 article p{font-size:11pt;line-height:1.4}
+.studybook.printable13 h2,.studybook.printable13 h3{break-after:avoid}
+.lesson27 :is(figure.spread2,.steps13),.studybook .problem:has(.mols2){break-inside:auto}
+.mols2{display:block;columns:2;column-gap:12px}
+.sample2{break-inside:avoid;display:inline-block;width:100%;margin:4px 0;font-size:10pt}
+.sample2 svg{max-height:42mm}
+.lesson27 .sample2 span{font-size:10pt}
+.problem figure{break-inside:avoid}
+.problem figure svg{max-height:50mm}
+.lesson27 .answer,.lesson27 .join{break-inside:avoid}
+.lesson27 .study,.lesson27 .beyond{break-inside:auto}
+.studybook.printable13 .lesson27 .split{columns:2}
+}
