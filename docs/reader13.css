@@ -1,0 +1,78 @@
+/* Reading and practice, edition 1.3 */
+.printable13 .lesson27{display:block;max-width:740px;margin:30px auto}
+.printable13 .leaf13{break-before:page;margin:2rem 0}
+.printable13 .problem:target{box-shadow:none}
+@media(min-width:861px){.studybook .jump13{display:none}}
+@media print{.printable13 .leaf13{margin:0}.printable13 .lesson27{margin-top:0}.printable13 .lesson27 article p{font-size:11pt;line-height:1.4}.printable13 .lesson27 h2{font-size:18pt}}
+:root{--sea:#006961;--navy:#173754;--line:#cfdbdf;--wash:#f2f7f6}
+body{color:var(--navy)}
+main.studybook{max-width:1020px;padding:42px 0 65px}
+.studybook h1,.studybook h2,.studybook h3,.studybook p{margin:0;line-height:1.18}
+.studybook h1{font-size:clamp(42px,5.2vw,74px);letter-spacing:-.044em;text-wrap:balance}
+.studybook h2{font-size:clamp(30px,3.3vw,44px);letter-spacing:-.022em;text-wrap:balance}
+.studybook h3{font-size:1.35rem;font-weight:normal}
+.studybook p{line-height:1.55;margin:.8rem 0}
+.studybook .standfirst{font-size:clamp(20px,2vw,26px);max-width:65ch;line-height:1.42;color:#344c61}
+.over,.tag13,.way,.links13,.rail13,.band13,.brief13,.studybook .steps,.studybook small,.go13{font:600 15px/1.42 'Segoe UI',Arial,sans-serif}
+.over,.tag13,.step13{text-transform:uppercase;letter-spacing:.085em;font-size:13px;color:var(--sea)}
+.studybook .over{margin:0 0 16px}
+.hero13{display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:center;gap:40px;margin-bottom:22px}
+.studybook .hero13 svg{width:100%;display:block;height:auto}
+.brief13{background:#f1f5f9;padding:16px 18px;margin-bottom:16px;font-weight:400}
+.rail13,.way,.links13,.band13,.go13{display:flex;gap:8px 22px;align-items:center;flex-wrap:wrap}
+.rail13{padding:16px 0 20px;border-bottom:1px solid var(--line)}
+.rail13 a,.links13 a,.go13 a{padding:6px 0}
+.studybook .rcap{padding:30px 0}
+.studybook .rcap summary{font:600 18px 'Segoe UI',sans-serif;color:var(--navy);padding:13px 0}
+.rcards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:15px 0}
+.rcards>div{padding:18px 22px;background:#f4f7f9;border-top:3px solid #2c5e85}
+.rcards p{font-size:18px}
+.rcards a{font:600 1rem 'Segoe UI',Arial,sans-serif}
+.studybody{display:grid;grid-template-columns:190px minmax(0,740px);gap:clamp(28px,5vw,70px);align-items:start}
+.studybody aside{position:sticky;top:24px;display:grid;gap:10px;font:16px/1.35 'Segoe UI',Arial,sans-serif;border-left:1px solid var(--line);padding-left:14px}
+.studybody aside a{text-decoration:none;padding:3px 0}
+.studybody section{margin:0 0 42px}
+.studybook .parthead{padding:19px 0 18px;border-block:2px solid var(--navy);margin-bottom:5px}
+.studybook .parthead h2{margin:.12em 0}
+.studybook .parthead a{font:16px/1.4 'Segoe UI',Arial,sans-serif}
+.studybook .problem{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;padding:25px 0 26px;border-bottom:1px solid var(--line);scroll-margin-top:15px;overflow-wrap:anywhere}
+.studybook .problem:target{box-shadow:inset 0 4px 0 var(--sea);background:#f7fafb}
+.studybook .problem h3{display:flex;justify-content:center;align-items:center;background:#e5f2ef;color:#00554e;align-self:start;margin-top:2px;padding:9px 2px;letter-spacing:.025em;font:700 17px/1.15 'Segoe UI',Arial,sans-serif}
+.problem.chall h3{background:#f9ecdf;color:#86350f}
+.problem.chall .tag13{color:#8a3917}
+.studybook .problem p{font-size:clamp(18px,1.6vw,21px);line-height:1.55;margin:.36em 0 .95em}
+.studybook .problem p:last-child{margin-bottom:.18em}
+.studybook .problem .steps{display:block;margin:14px 0 3px;color:var(--sea)}
+.studybook .problem .finish13{padding:12px 15px;background:#eff6f5}
+.studybook .problem .given13{font-size:17px;background:#f6f7f8;padding:12px 14px;margin:8px 0 16px}
+.studybook .problem svg{display:block;width:100%;max-width:540px;height:auto}
+.studybook .problem figure{margin:20px 0}
+.studybook figcaption{font:15px/1.5 'Segoe UI',sans-serif;padding-top:10px}
+.links13{gap:5px 18px;margin-top:10px}
+.links13 a{font-size:15px}
+.links13 .ref13{color:#425d71;font-size:14px;font-weight:500}
+.steps13{padding:15px 18px;border-left:3px solid var(--sea);background:var(--wash);margin:20px 0}
+.steps13 p{font-size:.92em}.lesson27 .steps13 h3{font-size:1.2em;margin:.4em 0}
+.lesson27 .steps13 details{background:white}
+.lesson27 .key13{padding:13px 16px;border-left:3px solid var(--sea);background:var(--wash);font-size:.95em;margin:1em 0}
+.lesson27 .go13{padding:19px 0;border-bottom:1px solid var(--line)}
+.lesson27 .orb13,.studybook .orb13{display:inline-block;white-space:nowrap;margin:.15em .1em;font:550 .95em/1.3 'Segoe UI Symbol','Segoe UI',sans-serif}
+.orb13 span{display:inline-flex;vertical-align:middle;align-items:center;justify-content:center;color:#163754;border:1px solid #43638a;width:1.8em;height:1.7em;margin-right:3px}
+.studybook .band13{border-block:1px solid var(--line);padding:18px 0}
+.note13{font:15px/1.5 'Segoe UI',Arial,sans-serif;color:#435768}
+.studybook .note13{max-width:82ch}
+.studybook footer{width:100%}
+@media(max-width:860px){.studybody{display:block}.studybody aside{display:none}.hero13{grid-template-columns:minmax(0,1fr) 175px;gap:15px}main.studybook{padding-top:30px}}
+@media(max-width:620px){.rcards,.hero13{display:block}.hero13 svg{max-width:172px;margin:0 auto}.rcards>div{margin:10px 0}.studybook .problem{grid-template-columns:minmax(0,1fr);gap:6px;padding:18px 0}.studybook .problem h3{width:53px;padding-block:6px}.studybook .given13{padding:10px}.studybook h1{overflow-wrap:anywhere}.links13{gap:5px 13px}}
+@media print{
+ @page{size:A4;margin:17mm}
+ .studybody,main.studybook{display:block;width:100%;margin:0;padding:0}
+ .studybook aside,.studybook .links13,.studybook .rail13,.studybook .rcap,.studybook footer,header,.go13,.endnav,.skip,.band13{display:none!important}
+ .studybook .hero13{display:block}.studybook .hero13 svg{display:none}.studybook h1{font-size:24pt}
+ .studybook .problem{break-inside:avoid;grid-template-columns:44px minmax(0,1fr);padding:10px 0}
+ .studybook .problem p,.studybook .problem .given13,.studybook .standfirst,.studybook p{font-size:11pt;line-height:1.36}
+ .studybook .parthead{break-after:avoid}.studybook .parthead h2{font-size:19pt}
+ .studybook .problem figure svg{max-height:57mm}.studybook .problem h3,.studybook .problem .steps,.studybook .tag13{font-size:10pt}
+ .studybook :is(a,.tag13,.problem h3,.problem .steps){color:#111;text-decoration:none}
+ .studybook .problem .given13{padding:0}.steps13{break-inside:avoid}
+}
