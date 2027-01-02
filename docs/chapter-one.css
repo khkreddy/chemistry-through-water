@@ -1,0 +1,58 @@
+/* Chapter 1. Particle, isotope, orbital and energy diagrams. */
+#p1{border:0;margin:0;padding-top:0}
+.plots{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:680px){.plots{grid-template-columns:1fr}.plots svg{max-width:360px;margin:auto}}
+.nuclide{display:inline-grid;vertical-align:middle;text-align:right;margin-right:1px;line-height:1}
+.nuclide sup,.nuclide sub{font-size:.65em;position:static}
+#p1 p:first-of-type{font-size:1.19em;line-height:1.4;color:var(--blue);letter-spacing:-.01em}
+.lesson27 .syllabus{margin-bottom:1.3em}
+.lesson27 section.reading{background:#fbf5eb;border-color:#ae6629;padding:clamp(16px,3vw,32px)}
+.reading :is(h2,h3){color:#803913}
+.lesson27 .cite,.lesson27 figcaption small,.lesson27 .nucleus small{font:15px/1.45 'Segoe UI',Arial,sans-serif}
+.lesson27 .cite a{color:#245876}
+.lesson27 .table{max-width:100%;overflow-x:auto}
+.lesson27 .table table{margin:12px 0;overflow-wrap:normal}
+.lesson27 :is(td,th){font-variant-numeric:tabular-nums}
+.lesson27 :is(.panels,.two){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.lesson27 .two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.lesson27 .tile,.lesson27 .sample{font:17px/1.42 'Segoe UI',Arial,sans-serif;letter-spacing:0;padding:14px 8px;background:#fff;color:#143655;text-align:center;border:1px solid #d3dfe6}
+.tile b,.sample b{display:block;font-size:1.35em}
+.lesson27 .nucleus{margin-top:12px;background:#fbf3e7;padding:11px 0;border:1px solid #e6cfae;border-radius:5px}
+.lesson27 .nucleus small{display:block;color:#78391d}
+.sample .nucleus{min-height:7.2em}
+.sample strong{color:#943f20}
+.lesson27 figure svg{display:block;width:100%;height:auto}
+.lesson27 .group{display:grid;justify-content:center;grid-template-columns:repeat(5,11px);gap:5px;margin:15px auto 5px}
+.group i{display:block;border-radius:50%;aspect-ratio:1;print-color-adjust:exact}
+.neg{background:#007775}.pos{background:#b74e2b}.neut{background:#617487}
+.lesson27 figcaption small{display:block;padding-bottom:12px}
+.lesson27 .orbitals{color:#133854;font:600 .94em/2.1 'Segoe UI',Arial,sans-serif}
+.box{display:inline-flex;justify-content:center;align-items:center;vertical-align:middle;white-space:nowrap;font:600 1.02em/1 'Segoe UI Symbol',Arial,sans-serif;min-width:2em;min-height:1.85em;border:1.5px solid #51768f;background:#f4f9fc}
+.lesson27 .endnav{margin:3rem 0 1.2rem}
+.lesson27 .table:focus-visible{outline:2px solid #a7451f;outline-offset:3px}
+.lesson27 .endnav a:last-child{margin-left:auto}
+.lesson27 .end{padding-bottom:22px}
+@media(max-width:600px){
+ .lesson27 figure{padding:10px 5px}
+ .lesson27 :is(.panels,.two){gap:5px}
+ .lesson27 .tile,.lesson27 .sample{padding:7px 2px;font-size:clamp(12px,3.4vw,16px)}
+ .lesson27 .nucleus small{font-size:12px}
+ .lesson27 .group{grid-template-columns:repeat(5,7px);gap:3px}
+ .lesson27 .table table{font-size:14px}
+ .lesson27 .table :is(td,th){padding:8px 4px}
+ .lesson27 td .box{min-width:1.7em}
+ .lesson27 .orbitals{font-size:.9em}
+ .lesson27 .endnav a:last-child{margin-left:0}
+}
+@media print{
+ .lesson27 .table{overflow:visible}
+ .lesson27 table{width:100%;table-layout:fixed}
+ .lesson27 .table :is(td,th){overflow-wrap:anywhere;font-size:9pt;padding:5pt}
+ .lesson27 .tile,.lesson27 .sample,.lesson27 .cite{font-size:10pt}
+ .lesson27 .nucleus{border:1px solid #777}
+ .lesson27 .end{display:none}
+ .lesson27 details.answer{break-inside:auto}
+ .lesson27 a{color:#111;text-decoration:none}
+ .lesson27 :is(h1,h2,h3){break-after:avoid-page}
+ .lesson27 .group{gap:3px;grid-template-columns:repeat(5,8px)}
+}
