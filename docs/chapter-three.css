@@ -1,0 +1,42 @@
+.lesson27 #start{margin:0;border:0;padding-top:8px}
+.lesson27 .syllabus a{font-size:15px}
+.lesson27 h1{font-size:clamp(38px,4.6vw,65px);line-height:1.06;text-wrap:balance}
+.lesson27 .rail a{font-size:14px;line-height:1.22;padding:5px 3px}
+.lesson27 .rail a:focus-visible{outline:3px solid #ab4d14}
+.studybook .problem>div{min-width:0}
+.lesson27 .lead,.lesson27 p,.problem p{overflow-wrap:anywhere}
+.studybook.printable13 .lesson27 article p{line-height:1.6}
+.studybook.printable13 .lesson27{margin:54px auto}
+.studybook.printable13 .lesson27 .kicker{border-top:3px solid #00554e;padding-top:16px}
+.studybook.printable13 .studybody{display:block}
+.studybook.printable13 section{scroll-margin-top:18px}
+@media(max-width:499px){.lesson27 article .steps13{padding:12px}.mols2{gap:10px}.lesson27 .lead{font-size:21px}.problem figure{padding:8px}}
+@media print{
+.studybook.printable13 .parthead{break-inside:avoid;display:block}
+.printable13 #practice .problem{display:block;break-inside:avoid}
+.studybook.printable13 .lesson27{margin:0}
+.studybook.printable13 .lesson27 article p{font-size:11pt;line-height:1.4}
+.studybook.printable13 h2,.studybook.printable13 h3{break-after:avoid}
+.lesson27 :is(figure.spread2,.steps13),.studybook .problem:has(.mols2){break-inside:auto}
+.mols2{display:block;columns:2;column-gap:12px}
+.sample2{break-inside:avoid;display:inline-block;width:100%;margin:4px 0;font-size:10pt}
+.sample2 svg{max-height:42mm}
+.lesson27 .sample2 span{font-size:10pt}
+.problem figure{break-inside:avoid}
+.problem figure svg{max-height:50mm}
+.lesson27 .answer,.lesson27 .join{break-inside:avoid}
+.lesson27 .study,.lesson27 .beyond{break-inside:auto}
+.studybook.printable13 .lesson27 .split{columns:2}
+}
+.lab3{padding:clamp(12px,3vw,24px);margin:1.6em 0;background:#f1f6f5;color:#143654;border:1px solid #c1d6d7;break-inside:avoid}
+.lab3 .pair3{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));margin:15px 0}
+.lab3 .panel3{background:white;text-align:center;border:1px solid #c6d5dc;display:flex;flex-direction:column;justify-content:center}
+.lab3 .panel3 svg{display:block;width:100%;max-width:345px;margin:auto;height:auto}
+.lab3 .panel3 b{display:block;margin:10px 4px 0;font:600 17px/1.4 'Segoe UI',Arial,sans-serif}
+.lab3 figcaption{color:#153550;font:17px/1.5 'Segoe UI',Arial,sans-serif;margin:12px 0}
+.lab3 .test3{margin-top:14px;padding:12px 14px;border-left:3px solid #16716a;background:#fff}
+.lab3 .test3 summary{font-weight:600;color:#064f52;cursor:pointer}
+.lab3 summary:focus-visible{outline:3px solid #984315;outline-offset:4px}
+.lab3 .test3 p{margin:8px 0 0}
+.lab3 svg text,.hero13 svg text{font-family:'Segoe UI',Arial,sans-serif}
+@media print{.lab3 .pair3{grid-template-columns:1fr 1fr}.lab3 .panel3 svg{max-height:40mm}.lab3 figcaption,.lab3 .test3,.lab3 .panel3 b{font-size:10pt}.lab3{padding:9px}}
